@@ -8,4 +8,29 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="GymManagement.BLL\DTOs\" />
+    <Folder Include="GymManagement.BLL\AutoMapper\" />
+    <Folder Include="GymManagement.BLL\Services\" />
+    <Folder Include="GymManagement.DAL\Data\" />
+    <Folder Include="GymManagement.DAL\Models\" />
+    <Folder Include="GymManagement.DAL\UnitOfWork\" />
+    <Folder Include="GymManagement.DAL\Repositories\" />
+    <Folder Include="GymManagement.PL\wwwroot\" />
+    <Folder Include="GymManagement.PL\Views\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
 </Project>
